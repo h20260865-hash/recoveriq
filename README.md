@@ -20,10 +20,10 @@ A proposed feature for merchant payment apps, shown as a working prototype.
 4. Search: ₹1250, today.
 
 ## Files
-- `app.py` screens, `texts.py` all wording in English and Hindi
+- `app.py` screens, `style.css` the look, `texts.py` all wording in English and Hindi
 - `detector.py` rules for possible double UPI payments
 - `cash_rule.py` cash taken, and the UPI payment also arrived (new, not yet scored on the large dataset)
-- `demo_data` one simulated supermarket, 1 September to 18 November 2026
+- `transactions.csv`, `counter_log.csv` one simulated supermarket, 1 September to 18 November 2026
 - `test_app.py` clicks through the app: `python test_app.py`
 
 ## Limits

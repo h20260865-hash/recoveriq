@@ -1,0 +1,81 @@
+/* Look: a shop's red cloth-bound ledger (bahi-khata), ruled paper and till receipts. */
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600;700&display=swap');
+:root{--paper:#E9EEF6;--page:#FFFFFF;--ink:#17264D;--soft:#4E5C80;--rule:#C9D4E6;--red:#A81E2B;--gold:#FFC83D;--gold-pale:#FFF3CF;--green:#1B7449;--green-pale:#DDF2E6}
+.stApp{background:var(--paper);color:var(--ink)}
+.stApp,.stApp p,.stApp label,.stApp input,.stApp button,.stApp li,.stApp td,.stApp th{font-family:'Mukta',sans-serif}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stMainBlockContainer"]{max-width:720px;padding:3.6rem 1rem 3rem}
+.stApp label p,.stApp [data-testid="stWidgetLabel"] p{color:var(--ink);font-weight:600;font-size:1.05rem}
+
+/* cover */
+.cover{background:var(--red);color:#fff;border-radius:6px 6px 0 0;padding:1.3rem 1.4rem 1.1rem;position:relative}
+.cover:after{content:"";position:absolute;left:.7rem;right:.7rem;bottom:.45rem;border-bottom:2px dashed rgba(255,255,255,.55)}
+.cover b{font:700 2.1rem/1.1 'Baloo 2',sans-serif;display:block}
+.cover span{display:block;font-size:1.12rem;line-height:1.4;margin:.15rem 0 .55rem;max-width:32ch}
+.sim{background:var(--gold);color:var(--ink);padding:.45rem 1.4rem;font-size:.95rem;font-weight:600;border-radius:0 0 6px 6px;margin-top:-1rem}
+
+/* tabs */
+.st-key-nav{background:var(--page);border-radius:10px;padding:.35rem;border:1px solid var(--rule)}
+.stApp .st-key-nav button{border:0;background:transparent;min-height:3rem;border-radius:7px;padding:.2rem .3rem}
+.stApp .st-key-nav button p{font-weight:700;font-size:1.02rem;color:var(--soft)}
+.stApp .st-key-nav [data-testid="stBaseButton-primary"]{background:var(--ink)}
+.stApp .st-key-nav [data-testid="stBaseButton-primary"] p{color:#fff}
+
+/* buttons */
+.stApp [data-testid="stBaseButton-secondary"]{background:#fff;border:1.5px solid #8D9BBB;color:var(--ink);min-height:3rem;border-radius:9px}
+.stApp [data-testid="stBaseButton-primary"]{background:var(--ink);border:1.5px solid var(--ink);color:#fff;min-height:3rem;border-radius:9px}
+.stApp [data-testid="stBaseButton-secondary"] p{color:var(--ink);font-weight:600;font-size:1.05rem}
+.stApp [data-testid="stBaseButton-primary"] p{color:#fff;font-weight:700;font-size:1.05rem}
+.stApp [data-testid="stBaseButton-secondary"]:hover{background:#F1F5FC;border-color:var(--ink)}
+.stApp button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.stApp button:disabled{opacity:.45}
+.stApp .st-key-save button{min-height:3.7rem}.stApp .st-key-save button p{font-size:1.25rem}
+
+/* pages */
+.st-key-page,[class*="st-key-card_"]{background:var(--page);border:1px solid var(--rule);border-radius:10px;padding:1.3rem 1.3rem 1.4rem}
+[class*="st-key-card_"]{border-top:6px solid var(--gold)}
+.h{font:700 1.65rem/1.25 'Baloo 2',sans-serif;color:var(--ink);margin:0}
+.p{font-size:1.1rem;color:var(--soft);margin:.1rem 0 0}
+.stApp [data-baseweb="input"],.stApp [data-baseweb="input"]>div,.stApp [data-testid="stNumberInputContainer"],.stApp [data-testid="stNumberInputContainer"] button{background:#F4F7FC;color:var(--ink);border-color:#8D9BBB}
+.stApp input{color:var(--ink);-webkit-text-fill-color:var(--ink)}
+.st-key-amount input{font:700 2.1rem/1.2 'Baloo 2',sans-serif!important;height:4rem;padding-left:1rem}
+.st-key-amount [data-testid="stNumberInputContainer"]{height:4rem}
+
+[data-testid="stDateInput"] div,[data-testid="stDateInputField"]{background-color:#F4F7FC!important;color:var(--ink)!important}
+[data-testid="stDateInput"] [data-baseweb="input"],[data-testid="stDateInput"]>div>div{border-color:#8D9BBB!important}
+[data-testid="stDateInput"] svg,[data-testid="stDateInput"] span{color:var(--ink)!important}
+[data-testid="stCheckbox"] label>div:first-of-type{background-color:#8D9BBB!important}
+[data-testid="stCheckbox"] label:has(input:checked)>div:first-of-type{background-color:var(--green)!important}
+
+/* notes */
+.note{border-radius:8px;padding:.8rem 1rem;font-size:1.08rem;line-height:1.5;color:var(--ink);background:var(--paper)}
+.note.ok{background:var(--green-pale);color:#0E5232;font-weight:600}
+.note.gold{background:var(--gold-pale)}
+.bell{display:flex;align-items:center;gap:.7rem;font-weight:700;font-size:1.12rem;color:var(--ink)}
+.bell i{background:var(--gold);min-width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;font:700 1.2rem 'Baloo 2',sans-serif}
+.st-key-bell{background:var(--gold-pale);border:1.5px solid var(--gold);border-radius:10px;padding:.7rem 1rem}
+
+/* the pair of receipts */
+.kind{font-weight:700;font-size:1.12rem;color:var(--ink)}
+.amt{font:700 3rem/1.05 'Baloo 2',sans-serif;color:var(--ink)}
+.pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:.7rem 0 1rem}
+.slip{background:var(--paper);padding:1rem .6rem 1.4rem;text-align:center;color:var(--ink);
+ clip-path:polygon(0 0,100% 0,100% 90%,95% 100%,90% 90%,85% 100%,80% 90%,75% 100%,70% 90%,65% 100%,60% 90%,55% 100%,50% 90%,45% 100%,40% 90%,35% 100%,30% 90%,25% 100%,20% 90%,15% 100%,10% 90%,5% 100%,0 90%)}
+.slip small{display:block;font-size:1rem;color:var(--soft)}
+.slip b{font:700 1.55rem/1.3 'Baloo 2',sans-serif;white-space:nowrap}
+.slip em{font-style:normal;display:block;font-weight:600}
+.gap{background:var(--gold);color:var(--ink);font-weight:700;font-size:.95rem;padding:.3rem .55rem;margin:0 -.4rem;z-index:1;border-radius:4px;white-space:nowrap}
+.why{font-weight:700;color:var(--ink);margin-bottom:.35rem}
+.why ul{margin:.2rem 0 0;padding-left:1.2rem}.why li{font-weight:400;font-size:1.05rem;color:var(--ink)}
+
+/* ledger table: red margin line */
+.khata{width:100%;border-collapse:collapse;color:var(--ink);font-size:1.08rem}
+.khata th{text-align:left;color:var(--soft);font-weight:600}
+.khata th,.khata td{padding:.6rem .7rem;border:0;border-bottom:1px solid var(--rule)}
+.khata th:first-child,.khata td:first-child{border-right:2px solid var(--red);font-weight:700;white-space:nowrap}
+.good{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}
+
+/* demo controls look like a different thing, because they are */
+.st-key-demo{border:2px dashed #8D9BBB;border-radius:10px;padding:1rem 1.2rem 1.2rem;margin-top:1.4rem}
+.demo b{color:var(--ink);font-size:1.08rem}.demo span{display:block;color:var(--soft)}
+@media(max-width:480px){.amt{font-size:2.6rem}.slip b{font-size:1.25rem}.gap{font-size:.85rem}.st-key-page,[class*="st-key-card_"]{padding:1rem}}
