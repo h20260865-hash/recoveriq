@@ -9,7 +9,7 @@ from cash_rule import cash_then_upi
 from detector import detect
 from texts import reasons, text
 
-DATA = Path(__file__).parent / "demo_data"
+DATA = Path(__file__).parent 
 START = pd.Timestamp("2026-11-18 19:40")
 S = st.session_state
 st.set_page_config(page_title="RecoverIQ demo", page_icon="🧾", layout="centered")
